@@ -17,6 +17,9 @@ const { t } = useI18n();
       class="product-box__image"
       :src="product.image"
       :alt="product.name"
+      loading="lazy"
+      decoding="async"
+      onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'"
     />
     <div class="product-box__info">
       <h3 class="product-box__title">{{ product.name }}</h3>
